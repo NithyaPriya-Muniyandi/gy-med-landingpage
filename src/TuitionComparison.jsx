@@ -5,7 +5,6 @@ const TuitionComparison = () => {
     <section className="w-full">
       <div className="flex flex-col md:flex-row w-full h-full">
 
-        {/* LEFT SIDE */}
         <div className="w-full md:w-7/12 bg-[#F8F8F8] p-8 md:p-16 flex flex-col items-center">
   <h2 className="font-poppins text-xl md:text-3xl tracking-wide font-semibold text-black mb-8 max-w-2xl text-center">
     How Texila American University Tuition Compares
@@ -15,7 +14,6 @@ const TuitionComparison = () => {
   <img
     src={feeDetails}
     alt="Tuition comparison chart"
-    className=""
   />
 
   <p className="mt-4 text-sm md:text-base text-black max-w-xl text-center">
@@ -27,12 +25,9 @@ const TuitionComparison = () => {
   </p>
 </div>
 
-
-        {/* RIGHT SIDE */}
      <div className="w-full md:w-5/12 bg-[#0F2854] text-white flex text-center">
   <div className="grid grid-cols-1 sm:grid-cols-2 w-full h-full">
 
-    {/* Box 1 */}
     <div className="border border-white/20 p-6 flex flex-col justify-center">
       <h3 className="font-poppins text-3xl md:text-4xl font-semibold">
         92%
@@ -44,8 +39,6 @@ const TuitionComparison = () => {
         (Since 2023)
       </p>
     </div>
-
-    {/* Box 2 */}
     <div className="border border-white/20 p-6 flex flex-col justify-center">
       <h3 className="font-poppins text-3xl md:text-4xl font-semibold">
         90%
@@ -57,8 +50,6 @@ const TuitionComparison = () => {
         (Since 2022)
       </p>
     </div>
-
-    {/* Box 3 */}
     <div className="border border-white/20 p-6 flex flex-col justify-center">
       <h3 className="font-poppins text-3xl md:text-4xl font-semibold">
         80%
@@ -70,8 +61,6 @@ const TuitionComparison = () => {
         (Since 2015)
       </p>
     </div>
-
-    {/* Box 4 */}
     <div className="border border-white/20 p-6 flex flex-col justify-center">
       <h3 className="font-poppins text-3xl md:text-4xl font-semibold">
         94%
@@ -83,9 +72,6 @@ const TuitionComparison = () => {
 
   </div>
 </div>
-
-
-
       </div>
     </section>
   );

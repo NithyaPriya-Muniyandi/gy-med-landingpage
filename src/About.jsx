@@ -5,24 +5,28 @@ import bgRight from "./assets/bg-shape-right.webp";
 
 const features = [
   {
-    title: "Practice in the US",
-    desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
+    title: "Encourage interest in STEM education",
+    //desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
   },
   {
-    title: "Dedicated Step 1 Prep Term",
-    desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
+    title: "Promote critical thinking and analytical skills",
+    //desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
   },
   {
-    title: "Fastest Timelines in the Caribbean",
-    desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
+    title: "Recognize academically talented pupils",
+    //desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
   },
   {
-    title: "Personalized Education",
-    desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
+    title: "Create healthy academic competition among schools",
+    //desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
+  },
+   {
+    title: "Inspire learners to pursue careers in science and innovation",
+    //desc: "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
   },
 ];
 
-const WhyChooseTexila = () => {
+const About = () => {
   return (
     <section className="relative bg-brandBlue py-8 md:py-16 overflow-hidden">
 
@@ -42,15 +46,17 @@ const WhyChooseTexila = () => {
 
         {/* Heading */}
         <h2 className="text-center font-poppins text-white text-xl mb-8 md:text-4xl font-semibold tracking-wide">
-          Why Choose Texila?
+          About the Competition
         </h2>
         <p className="mt-3 text-center text-sm md:text-base text-white/80 max-w-2xl mx-auto">
-          It is a long established fact that a reader will be distracted by the readable
-          content of a page when looking at its layout.
+          The Texila National Quiz Competition is a national academic initiative aimed at promoting excellence in Science, Technology, Engineering, and Mathematics (STEM) among secondary school learners in Zambia.
+        </p>
+         <p className="mt-3 text-center text-sm md:text-base text-white/80 max-w-2xl mx-auto">
+          The competition seeks to:
         </p>
 
         {/* Cards */}
-      <div className="mt-6 md:mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 md:gap-0">
+      <div className="mt-6 md:mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-6 md:gap-0">
 
   {features.map((item, index) => (
     <div
@@ -100,4 +106,4 @@ const WhyChooseTexila = () => {
   );
 };
 
-export default WhyChooseTexila;
+export default About;

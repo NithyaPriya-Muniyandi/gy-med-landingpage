@@ -16,12 +16,7 @@ const students = [
     desc: "Inspiring Experience at TAU",
     location: "Guyana",
   },
-  {
-    image: student1,
-    name: "Dr. Osbert MC Andrew’s",
-    desc: "A Journey of Transformation at TAU",
-    location: "Guyana",
-  },
+
 ];
 
 const StudentSuccess = () => {
@@ -35,7 +30,7 @@ const StudentSuccess = () => {
         <h2 className="text-center font-poppins text-xl md:text-4xl font-semibold text-black tracking-wide mb-8">
           Find Your Success at Texila
         </h2>
-        <p className="mt-2 text-center max-w-xl mx-auto text-center font-poppins text-sm md:text-base">
+        <p className="mt-2 max-w-xl mx-auto text-center font-poppins text-sm md:text-base">
           Discover the Caribbean medical school experience through students and alumni!
         </p>
 
